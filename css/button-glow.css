@@ -1,0 +1,61 @@
+/* FILE: style.css */
+body {
+  background: #1a1a1a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.glow-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 40px;
+  text-decoration: none;
+  font-size: 14px;
+  text-transform: uppercase;
+  font-weight: bold;
+  color: #5A250A;
+  background: #d1d1d1;
+  border: 1px solid rgba(255,255,255,0.6);
+  border-radius: 999px;
+  overflow: hidden;
+  z-index: 2;
+  cursor: pointer;
+  transition: 0.2s ease;
+  transition: all 0.3s ease;
+}
+
+.glow-btn:hover{
+     box-shadow: 0px 0px 9px 3px rgba(255, 68, 0, 0.429);
+     transition: all 0.3s ease;
+}
+
+.arrow {
+  width: 18px;
+  transition: transform 0.3s ease;
+  fill: #5A250A;
+}
+
+.glow-btn:hover .arrow {
+  transform: translateX(5px);
+}
+
+/* MOVING GLOW with ADDED LAYER */
+.cursor-glow {
+  position: absolute;
+  width: 200px;
+  height: 120px;
+  background: radial-gradient(43.3% 44.23% at 50% 49.51%, #FFFFF7 29%, #FFFACD 48.5%, #F4D2BF 60.71%, rgba(214,211,210,0) 100%);
+  border-radius: 50%;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  filter: blur(5px);
+  z-index: -1;
+}

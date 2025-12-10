@@ -1,0 +1,47 @@
+.grid{
+    background-color: rgb(244, 242, 241);
+    border: 2px solid rgb(236, 232, 232);
+    padding: 10px;
+    box-shadow: 0 10px 12px 2px rgb(9, 10, 10);
+    border-radius: 10px;
+}
+
+.image-grid {
+    display: flex;
+    flex-direction: column;
+    height: 400px;
+    width: 300px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.grid:hover{
+    background-color: aqua;
+    box-shadow: 0 10px 12px 2px rgb(9, 196, 34);
+}
+
+
+
+a{
+    margin-left: 10px;
+}
+
+.item img {
+    height: 100px;
+    width: 100px;
+}
+.item p{
+    font-size: 10px;
+    text-align: center;
+}
+
+.parent{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+body{
+    background-color: rgb(244, 239, 239);
+}

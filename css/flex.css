@@ -1,0 +1,28 @@
+.flex-container{
+    display: flex;
+    flex-direction: column-reverse;
+    height: 100vh;
+        width: 100vw;
+        justify-content:space-around;
+    align-items:center;
+
+}
+
+.flex-item{
+    background-color: #333;
+    color: aliceblue;
+    height: 50px;
+    width: 50px;
+    border: 2px solid red;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.flex-item:hover{
+    background-color: red;
+    border-color: black;
+    color: greenyellow;
+}

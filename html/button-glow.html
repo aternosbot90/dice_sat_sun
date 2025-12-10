@@ -1,0 +1,36 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cursor Glow Button</title>
+  <link rel="stylesheet" href="../css/button-glow.css" />
+</head>
+<body>
+  <a href="#" class="glow-btn" id="glowBtn">
+    <span>See in Action</span>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 9" class="arrow">
+      <path d="M12.495 0 17 4.495 12.495 8.99l-.99-.99 2.805-2.805H0v-1.4h14.31L11.505.99z" />
+    </svg>
+    <div class="cursor-glow" id="cursorGlow"></div>
+  </a>
+
+  <script>
+    const btn = document.getElementById("glowBtn");
+    const glow = document.getElementById("cursorGlow");
+
+    btn.addEventListener("mousemove", (e) => {
+      const rect = btn.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+
+      glow.style.opacity = 1;
+      glow.style.left = `${x}px`;
+      glow.style.top = `${y}px`;
+    });
+
+    btn.addEventListener("mouseleave", () => {
+      glow.style.opacity = 0;
+    });
+  </script>
+</body>
+</html>

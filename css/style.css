@@ -1,0 +1,27 @@
+label {
+     color: green;
+        }
+        .h1tag {
+            color: red;
+        }
+        h1{
+            color: rgba(233, 19, 19);
+            font-size: 10;
+        }
+        
+        .hid{
+            color: red;
+        }
+        #header{
+            color: blue;
+        }
+
+        input{
+            color: #790055;
+}
+
+.h1tag{
+    color:#790055;
+}
+
+/* inline>>id>>>class>>selector */
