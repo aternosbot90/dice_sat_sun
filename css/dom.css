@@ -1,0 +1,38 @@
+/* .head{
+    background-color: aqua;
+}
+
+.highlight{
+    background-color: bisque;
+}
+
+h2{
+    display: inline;
+} */
+body{
+    background-color: rgb(28, 28, 28);
+}
+
+#btn{
+    position: relative;
+    top: 13rem;
+    left: 50%;
+    width: 100px;
+    height: auto;
+    background-color: aquamarine;
+    text-align: center;
+    line-height: 50px;
+    cursor: pointer;
+    border-radius: 20px ;
+    transition: all 0.3s ease-in-out;
+    color: white;
+
+}
+
+#btn:hover{
+    background-color: rgb(25, 121, 112);
+}
+
+#btn:active{
+    transform: scale(0.95);
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            background-color: #ffffff;
+            color: #000000;
+            font-family: Arial, sans-serif;
+        }
+        #hide{
+            display: none;
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <input required id="name" type="text" placeholder="name">
+        <br>
+        <div id="hide">
+            <p> your name should be greater then 3 characters </p>
+         </div>
+        <br>
+        <input type="email" placeholder="email">
+        <br><br>
+        <select>
+            <option value="male">male</option>
+            <option value="male">female</option>
+            <option value="male">others</option>
+        </select>
+        <br><br>
+        <textarea placeholder="tell me about you...."></textarea>
+        <br><br>
+        <input type="submit">
+    </form>
+   
+    <script src="../js/formError.js"></script>
+</body>
+</html>

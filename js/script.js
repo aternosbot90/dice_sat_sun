@@ -1161,3 +1161,511 @@
 //   console.log(c());
 //   console.log(c());
 //   console.log(c());
+
+//#6 print prime number from 1 to 50;
+
+// for(let num = 2; num<=50; num++){
+//   let prime = true;
+//   for(let i  = 2; i<num; i++){
+//     if(num%i===0){
+//       prime = false;
+//       break;
+//     }
+//   }
+//   if(prime){
+//     console.log(num);
+//   }
+// }
+
+//#Array
+
+// let a = [10,20,30,40,50];
+
+// a[1] = 50; // to change a number or string in a array 
+
+// console.log(a);
+
+// Arrays method:- push,pop,shift,unshift,spice,slice,reverse,sort;
+
+//#push:-
+
+// let a = [1,2,3,4,5];
+// a.push(1000)
+// console.log(a);
+
+//#pop
+
+// let arr = [1,2,3,4,5];
+// arr.pop();
+// console.log(arr);
+
+//#shift
+
+// let b = [1,2,3,4,5];
+// b.shift();
+// b.shift();
+// console.log(b);
+
+//#unshift
+
+// let c = [1,2,3,4,5];
+// c.unshift(8,2);
+// console.log(c);
+
+//#splice
+
+// let arr = [1,2,3,4,5]
+// arr.splice(2,1);
+// console.log(arr);
+
+//#slice
+
+// let arr = [1,2,3,4,5]
+// let arr2 = arr.slice(0,3)
+// console.log(arr)
+// console.log(arr2);
+
+//#reverse
+
+// let arr = [1,2,3,4,5]
+// arr.reverse();
+// console.log(arr)
+
+//#sort
+
+// let arr = [1,3,2,6,5]
+//  arr.sort(function(a,b){
+//        return b-a;
+//       })
+// console.log(arr);
+
+//#Map
+
+// let arr3 = [11,20,133,24,55]
+// arr3.forEach(function(val){
+//    console.log(val + 5);
+// })
+
+
+// let arr = [1,2,3,4,5,6]
+// let arr2 = arr.map(function(val){
+//   return 12 + val;
+// })
+// console.log(arr2);
+// console.log(arr)
+
+// let arr = [10,5,4,22,3,16]
+
+// let newarr = arr.map(function(val){
+//     if(val>=10){
+//       return "number is greater";
+//     }
+//     else{
+//       return "number is small " + val
+//     }
+// })
+
+// console.log(newarr);
+
+//map ko ham jab use karte hai jab hame purane array ke data ko use karke ek naya array bana pade.
+
+// let arr = [11,20,45,33,79,0]
+
+// let arr2 = arr.map(function(val){
+//   return val+5;
+// })
+
+// console.log(arr2);
+// console.log(arr);
+
+//#filter
+
+// let arr = [1,2,3,4,5,6,7,8];
+
+// let arr2 = arr.filter(function(val){
+//           if(val>4) return true;
+// })
+// console.log(arr2);
+
+// let arr3 = arr.filter(function(val){
+//   if(val%2===0) return true;
+// })
+// console.log(arr3);
+
+//#Reduce
+
+// let arr = [10,11,77,43,92];
+// let sum = arr.reduce(function(a,b){
+//       console.log(a,b);
+//       return a+b;
+// },0)
+// console.log(sum);
+
+//#find
+
+// let arr = [60,55,77,43,55,92];
+// let find = arr.find(function(val){
+//     if(val>50) return true;
+// })
+
+// console.log(find);
+
+
+// let arr2 = [10,11,77,43,92];
+// let find2 = arr2.find(function(val){
+//   return val>50;
+// })
+// console.log(find2);
+
+// let arr3 = [
+//        {id:3,val:1},
+//        {id:1,val:1},
+//        {id:2,val:2}
+// ]
+
+// let va = arr3.find(function(val){
+//         return val.val === 1;
+// })
+// console.log(va);
+
+//#some
+
+// let arr = [1,2,3,5,6,7,8];
+
+// let sm = arr.some(function(val){
+//        return val>7;
+// })
+
+// console.log(sm);
+
+//#every
+
+// let arr2 = [22,10,44,20,50];
+
+// let ev = arr2.every(function(val){
+//        return val>21;
+// })
+
+// console.log(ev);
+
+//Destructing, spread operator
+
+// let arr = [1,2,3,4,5,6];
+// let [a,b,c,d] = arr;
+// a = a+2;
+// console.log(a);
+// console.log(b);
+// console.log(c);
+// console.log(d);
+
+// let num = 10
+// let e = num;
+
+//spread operator
+
+// let arr = [1,23,45,67]
+// let arr2 = [...arr] //spread operator
+
+// arr2.pop();
+
+// console.log(arr2);
+// console.log(arr);
+
+//Questions]
+
+//#1 create an array with 3 fruits an print the second fruit
+
+// let fruits = ["apple","mango","banana"]
+// console.log(fruits[1]);
+
+//#2 add "mango" at the end and "pineapple" at the begining of this array
+  //  let fruit = ["apple", "banana"]
+
+//#3 replace "Banana" with "kiwi" in the array :-
+  //  let fruits = ["apple","banana"]
+  //  fruits.pop()
+  //  fruits.push("kiwi")
+  
+  //  console.log(fruits);
+
+  //#4 Insert "red" and "blue" ar the index 1 in this array:
+    // let colors = ["green","yellow"]
+    
+
+    // colors.splice(1,0, "red","blue");
+    //   console.log(colors);
+
+  //#5 extract only the middle 3 elements in this array:-
+    // let items = [1,2,3,4,5,6,7];
+    // let newItems = items.slice(2,5);
+
+    
+    // console.log(newItems);
+    
+    //#6 sort this array alphabetically and then reverse it:
+    
+    // let names = ["zara","Arjun","Mira","Bhavya"];
+    // console.log(names.sort().reverse());
+
+    // use map() to square each number
+
+    // let arr = [1,2,3,4];
+    // let square = arr.map(function(val){
+    //   return val*val
+    // })
+    // console.log(square);
+
+
+//    let arr = [5,12,87,20,4];
+//    let result = arr.filter(function (num) {
+//   return num > 10;
+// });
+// console.log(result);
+
+// use reduce method to find the sum of array 
+
+// let arr = [10,20,30];
+// let sum = arr.reduce(function(a,b){
+//   return a+b;
+// },0)
+// console.log(sum);
+
+// let fullname = ["john","doe"]
+
+
+// let [firstName, lastName] = fullname;
+
+// console.log("firstName: " + firstName);
+// console.log("lastName: " + lastName);
+
+//merge two arrays using spread operator
+
+// let a = [1,2]
+// let b = [3,4]
+
+// let c = [...a,...b]
+
+// console.log(c);
+
+
+// Add "india" to the start of this arrya using spread operator
+
+// let countries = ["usa","uk"]
+// countries = ["india",...countries];
+// console.log(countries);
+
+//Objects:-
+
+// let arr = [1,2,3]
+// console.log(arr[1]);
+
+
+// let obj = {
+//   names:"john",
+//   age:25,
+//   city:"newyork"
+// }
+
+
+// let obj2 = obj.names
+// console.log(obj2);
+
+//key value structure
+
+// let obj = {
+     //key  //value
+//   name: "dice"
+// }
+
+//#Nesting and deep access:-
+
+// const user = {
+//   name: "john",
+//   address:{
+//     city:"new-york",
+//     pincode: 110036,
+//     location:{
+//      lat: 12.987,
+//      lng: 77.587
+//     }
+//   }
+// }
+
+// let address = user.address.location.lat
+// console.log(address);
+
+//# object destructuring
+
+// let {lat ,lng} = user.address.location
+
+// console.log(lat);
+// console.log(lng);
+
+//looping:-
+
+// let obj2 = {
+//   name:"john",
+//   age:25,
+//   city:"new-york"
+// }
+
+// for(let ghj in obj2){
+//   console.log(ghj);
+// }
+
+// for(let key in obj2){
+//   console.log(obj2[key]);
+// }
+
+// for(let key in obj2){
+//   console.log(key,":",obj2[key])
+// }
+
+//object keys,values
+
+// let obj = {
+//   name:"john",
+//   age:25,
+//   city:"new-york"
+// }
+
+// let keys = Object.keys(obj)
+// console.log(keys);
+
+// let values = Object.values(obj)
+// console.log(values);
+
+// //object entries
+// let entries = Object.entries(obj)
+// console.log(entries);
+
+// spread 
+// let obj2 = {lastName:"doe",...obj}
+// console.log(obj2);
+
+// let obj = {
+//   name:"john",
+//   age:25,
+//   city:"new-york",
+//   location:{
+//     lat:12.987,
+//     lng:77.587
+//   }
+// }
+
+
+// let obj2 = {...obj}//real copy nahi banta 
+// obj2.name = "jake"
+// obj2.location.lat = 10;
+// obj2.location.lng = 90;
+
+// let obj3 = {
+//   name:"john",
+//   age:25,
+//   city:"new-york"
+// }
+
+// let obj4 = Object.assign({location:{
+//    lat:10,
+//    lng:90
+// }},obj3);
+// console.log(obj4);
+
+
+// deep cloning
+
+// let obj = {
+//   name:"john",
+//   age:25,
+//   city:"new-york",
+//   location:{
+//     lat:12.987,
+//     lng:77.587
+//   }
+// }
+
+// let obj2 = JSON.parse(JSON.stringify(obj));
+
+// obj2.location.lat = 10;
+// obj2.location.lng = 90;
+// console.log(obj2);
+
+//#1 given a dynamic key let key = "age", how will you access user[key]
+//     let key = 'name';
+
+//     const user = {
+//       name: "kunal",
+//       age: 26
+//     }
+// console.log(user[key]);
+
+// let arr = [1,2,3,4];
+// let index = 2
+// console.log(arr[index]);
+
+//#2 from the object below print lat
+
+// const loc  = {
+//   city:"delhi",
+//   coordinate:{
+//     lat:12.987,
+//     lng:77.587
+//   }
+// }
+// console.log(loc.coordinate.lat);
+
+//#3 what will happen if coordinates is missing? how to prevent error
+
+// const loc  = {
+//   city:"delhi",
+//   coordinates:{
+//     lat:12.987,
+//     lng:77.587
+//   }
+// }
+// console.log(loc?.coordinate?.lat);
+
+//#4 destructure city and lat form the location object above:-
+
+// let {city} = loc;
+// let {lat} = loc.coordinates;
+
+// console.log(city,lat);
+
+//#5 Destrucuture the key "first-name" as a variable called firstName 
+
+// const user = {
+//   "first-name": "dice"
+// };
+
+// let {"first-name":firstName} = user
+
+// console.log(firstName);
+
+//#6n use for-in to all keys in this object to print keys and values
+
+// const course = {
+//   title : "javaScript",
+//   duration: "6week"
+// }
+
+// let entries = Object.entries(course).forEach(function(val){
+//   console.log(val[0]+' : '+val[1]);
+// })
+// console.log(entries);
+
+//#8  deep clone the obj 
+
+  //  let obj = {
+  //   name:"john",
+  //   age:25,
+  //   city:"new-york",
+  //   location:{
+  //     lat:12.987,
+  //     lng:77.587
+  //   }
+  //  }
+
+
+
+
